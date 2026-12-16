@@ -1,0 +1,31 @@
+[
+  {
+    "term": "Oligarchy",
+    "definition": "In Aristotle’s framework, rule by the wealthy in their own interest.",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  {
+    "term": "Aristocracy",
+    "definition": "In Aristotle’s framework, rule by a few directed toward the common interest.",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  {
+    "term": "Democracy",
+    "definition": "In Aristotle’s classification, a constitution associated with the political authority of the free poor.",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  {
+    "term": "Property qualification",
+    "definition": "A requirement based on property or wealth for participation in political institutions.",
+    "source_ids": [
+      "S1",
+      "S2"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What was oligarchy in ancient Greece?",
+    "answer": "A form of concentrated political rule, associated by Aristotle especially with wealthy rulers.",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  {
+    "question": "Did Plato discuss oligarchy?",
+    "answer": "Yes. Republic VIII examines a constitution organized around wealth.",
+    "source_ids": [
+      "S2"
+    ]
+  },
+  {
+    "question": "When did the Four Hundred take office?",
+    "answer": "In 411 BCE in Athens.",
+    "source_ids": [
+      "S3"
+    ]
+  },
+  {
+    "question": "When was Athenian democracy restored after the Thirty?",
+    "answer": "In 403 BCE.",
+    "source_ids": [
+      "S4"
+    ]
+  },
+  {
+    "question": "Were aristocracy and oligarchy identical for Aristotle?",
+    "answer": "No. He distinguished them by the interests served and the character of rule.",
+    "source_ids": [
+      "S1"
+    ]
+  }
+]
